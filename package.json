@@ -43,14 +43,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vipinjaiswal/rn-floating-video-player.git"
+    "url": "git+https://github.com/vipin208/rn-floating-video-player.git"
   },
   "author": "Vipin Jaiswal",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/vipinjaiswal/rn-floating-video-player/issues"
+    "url": "https://github.com/vipin208/rn-floating-video-player/issues"
   },
-  "homepage": "https://github.com/vipinjaiswal/rn-floating-video-player#readme",
+  "homepage": "https://github.com/vipin208/rn-floating-video-player#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
