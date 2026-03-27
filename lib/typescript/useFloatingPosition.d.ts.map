@@ -1,0 +1,1 @@
+{"version":3,"file":"useFloatingPosition.d.ts","sourceRoot":"","sources":["../../src/useFloatingPosition.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,QAAQ,EAAc,MAAM,cAAc,CAAC;AAQpD,wBAAgB,mBAAmB,CACjC,eAAe,EAAE;IAAE,CAAC,EAAE,MAAM,CAAC;IAAC,CAAC,EAAE,MAAM,CAAA;CAAE,EACzC,SAAS,EAAE,OAAO,EAClB,UAAU,EAAE,OAAO;;;;;mBA6BZ,MAAM,MAAM,MAAM;kBAOlB,MAAM,MAAM,MAAM;;EA8C1B"}

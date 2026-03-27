@@ -1,0 +1,16 @@
+# Dev/test files — excluded from npm publish
+__tests__/
+__fixtures__/
+__mocks__/
+example/
+.eslintrc
+.eslintrc.js
+.babelrc
+.babelrc.js
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+tsconfig*.json
+.github/
+.vscode/
