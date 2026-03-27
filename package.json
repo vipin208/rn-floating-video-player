@@ -1,6 +1,6 @@
 {
   "name": "rn-floating-video-player",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A smooth, draggable floating video player for React Native with Picture-in-Picture (PiP), full controls, and edge snapping",
   "main": "lib/commonjs/index.js",
   "module": "lib/module/index.js",
